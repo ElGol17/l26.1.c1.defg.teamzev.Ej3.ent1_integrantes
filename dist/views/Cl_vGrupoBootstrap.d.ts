@@ -1,0 +1,10 @@
+import type { I_vGrupo } from "../interfaces/I_vGrupo.js";
+export default class Cl_vGrupoBootstrap implements I_vGrupo {
+    private lblPromedio;
+    private lblTotal;
+    private btNuevaPersona;
+    constructor();
+    onNuevaPersona(callback: () => void): void;
+    reportar(promedio: number, total: number): void;
+}
+//# sourceMappingURL=Cl_vGrupoBootstrap.d.ts.map
